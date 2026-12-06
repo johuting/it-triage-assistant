@@ -1,5 +1,7 @@
 # TechTriage AI
 
+[![CI](https://github.com/johuting/it-triage-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/johuting/it-triage-assistant/actions/workflows/ci.yml)
+
 Intelligent IT support ticket triage powered by Claude.
 
 Describe any IT issue in plain English — TechTriage AI instantly classifies it by priority, category, and resolution steps. Built for IT helpdesks, MSPs, and IT Analysts who are tired of manual triage.
