@@ -121,6 +121,13 @@ export async function POST(req: NextRequest) {
       headers: { 'X-RateLimit-Remaining': String(remaining) },
     });
   } catch (error) {
+    if (error instanceof SyntaxError) {
+      return NextResponse.json(
+        { error: 'Invalid JSON body.' },
+        { status: 400 }
+      );
+    }
+
     if (error instanceof z.ZodError) {
       return NextResponse.json(
         { error: 'Invalid input. Please check your submission.' },

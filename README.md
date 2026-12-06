@@ -24,6 +24,8 @@ Next.js · TypeScript · Tailwind CSS · Claude API (claude-sonnet-4-6) · Supab
 4. `npm run dev`
 5. Open http://localhost:3000
 
+`npm test` runs the Vitest suite — all external calls (Claude API, Supabase) are mocked, so no keys are needed.
+
 ## Deploy
 
 Push to GitHub → import to Vercel → add environment variables → deploy.
